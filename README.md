@@ -1,7 +1,6 @@
 - 👋 Eu sou gustavo kogistski correa
-- 👀 Estou interessado em aprender cada dia mais, estou estudando,https://www.alura.com.br/, scratch,p+5
-- 🌱Atualmente estou aprendendo programação e desenvolver aplicativos
-- 💞️ Estou procurando colaborar pra contribuir com o mundo, e as pessoas para um bem estar do mundo
+- 🌱Atualmente faço programação faço sites, ladding pages entre outros
+- 💞️ Estou procurando colaborar com qualquer meio trabalhista
 - 📫 Onde me achar @gustavo.kogistski@gmail.com
 
 <!---
